@@ -17,9 +17,9 @@
 
 ## 一、下载与安装
 
-1. 在本仓库页面点击 `Code` → `Download ZIP`，解压后将文件夹重命名为 `literature-search`。
-2. 将整个文件夹放入 Claude Code 的个人 skills 目录。安装后应能找到 `~/.claude/skills/literature-search/SKILL.md`；Windows 对应路径为 `%USERPROFILE%\.claude\skills\literature-search\SKILL.md`。
-3. 按下文配置软件环境和知网访问权限。在 Claude Code 中输入 `/literature-search`，或直接提出文献检索、文献综述任务。
+1. 在本仓库页面点击 `Code` → `Download ZIP`，解压后将文件夹重命名为 `snowball-literature-search`。
+2. 将整个文件夹放入 Claude Code 的个人 skills 目录。安装后应能找到 `~/.claude/skills/snowball-literature-search/SKILL.md`；Windows 对应路径为 `%USERPROFILE%\.claude\skills\snowball-literature-search\SKILL.md`。
+3. 按下文配置软件环境和知网访问权限。在 Claude Code 中输入 `/snowball-literature-search`，或直接提出文献检索、文献综述任务。
 
 ---
 
@@ -30,7 +30,7 @@
 | 块                               | 内容                                                                                                                                                                                                     |
 | -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **frontmatter**            | name、description（含触发关键词）                                                                                                                                                                        |
-| **触发口令**               | 说「做文献综述」「文献综述」「文献检索」「检索文献」「滚雪球检索」「梳理文献」「这个题目的文献」任一句即调用；或 `/literature-search`                                                      |
+| **触发口令**               | 说「做文献综述」「文献综述」「文献检索」「检索文献」「滚雪球检索」「梳理文献」「这个题目的文献」任一句即调用；或 `/snowball-literature-search`                                                      |
 | **阶段一：文献检索**       | 第 1 步直接检索→按结果分**路径 A（成熟问题：直接+滚雪球）** / **路径 B（稀缺场景：拆解 A=B+C+泛化+滚雪球）**→ 第 2 步滚雪球（后向+前向、最多 3 轮、种子标准四条并集）→ 贯穿技巧"被引排序" |
 | **阶段二：文献综述骨架**   | 三段式（梳理→空白→切入）、三心圆地图、普遍 vs 特殊问题分开的证据来源、空白的两种写法                                                                                                                   |
 | **筛选标准**               | 顶级刊＞C刊＞C扩＞普通刊（优先级非硬门槛）；排除报纸/公报/辑刊/学位论文/工作报道                                                                                                                         |
